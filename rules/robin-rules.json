@@ -1,7 +1,7 @@
 {
   "name": "PAD Robin syntax rules",
-  "pad_build": "2.74.00191.26302",
-  "date": "2026-11-07",
+  "pad_build": "2.74.00215.26322",
+  "date": "2026-11-27",
   "description": "Single source for the Robin syntax rules. tools render them into README.md, PROMPT.md and other copies such as a skill or an app prompt (rules/render-rules.js), and test the checker against them (rules/rules.test.js). A silent or error rule must cite probes from probe-corpus.json that show both the failure and the fix.",
   "fields": {
     "kind": "silent = PAD drops the whole paste with no error; error = the row lands with an error; value = pastes but PAD reads a different value; works = confirmed to paste; lenient = PAD accepts variations; rule = basic syntax; usage = how to use the KB (prompt only)",
