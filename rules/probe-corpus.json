@@ -1,8 +1,8 @@
 {
  "name": "PAD Robin syntax probe corpus",
- "pad_build": "2.74.00191.26302",
- "date": "2026-11-07",
- "description": "Probe pastes into PAD Designer (paste only, nothing run; written in October 2026, every probe re-pasted on PAD 2.74.00191.26302 on 2026-11-07) with the outcome PAD gave. rejected = PAD dropped the whole paste silently (empty canvas, no error); errors = rows landed with errors; clean = zero errors. details are PAD's own description of each canvas row, where captured. Robin lines here are test inputs, not recommendations: many are deliberately wrong.",
+ "pad_build": "2.74.00215.26322",
+ "date": "2026-11-27",
+ "description": "Probe pastes into PAD Designer (paste only, nothing run; written in October 2026, every probe re-pasted on PAD 2.74.00215.26322 on 2026-11-27) with the outcome PAD gave. rejected = PAD dropped the whole paste silently (empty canvas, no error); errors = rows landed with errors; clean = zero errors. details are PAD's own description of each canvas row, where captured. Robin lines here are test inputs, not recommendations: many are deliberately wrong.",
  "counts": {
   "clean": 322,
   "rejected": 106,

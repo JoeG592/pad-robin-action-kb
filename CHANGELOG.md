@@ -1,5 +1,14 @@
 # Changelog
 
+## 3.9.3 (2026-11-27)
+
+Re-validated on the second PAD 2.74 build (2.74.00215.26322). Classic KB 3.5.1 and Power Fx edition 1.2.1: the records are the same as in 3.5.0 and 1.2.0, with the new build and re-paste date. The Type References (3.1.1 and Power Fx 1.0.0) carry the new date only, and the prompts and guides are unchanged.
+
+- **This PAD build changed nothing for Robin.** The action ids, arguments, outputs and declared errors of all 1,271 selector forms were re-extracted from the module DLLs and are identical to 2.74.00191.26302.
+- **Full re-paste, both editions:** all 1,135 golden examples re-pasted exactly as published, 93 batches each, zero errors.
+- **Syntax regression:** all 456 probes in `rules/probe-corpus.json` re-pasted. Every probe gave the same outcome and row count as on 2.74.00191.26302. The corpus and `rules/robin-rules.json` now name the new build.
+- **Not re-run on this build:** the `error_handling` load test (cloud-triggered runs) and the Deployment KB's checks, both last run on 2.74.00191.26302.
+
 ## 3.9.2 (2026-11-07)
 
 Smaller clones. The KB data files, Type References, prompts and guides are unchanged. Suggested by a user on Reddit.
