@@ -1,5 +1,18 @@
 # Changelog
 
+## 3.9.4 (2026-11-28)
+
+Deployment KB 1.2.1: re-checked on the second PAD 2.74 build (2.74.00215.26322). The KB data files, Type References, prompts, rules and the Solutions KB are unchanged. This covers the two things 3.9.3 listed as not re-run on that build.
+
+- **The Deployment KB's PAD-dependent claims were re-run on 2.74.00215.26322 (2026-11-27), with the same results as on 2.74.00191.26302:**
+  - a desktop flow created from scratch through the API, with all seven input and output types, run from a cloud flow (including a missing required input failing with `InvalidRobinArgument`, and defaults ignored on cloud runs)
+  - a child flow through `External.RunFlow`
+  - an Office 365 Users cloud connector action
+  - a Console run by link
+  - definition writes started from the cloud in both editions, and UI elements written through the API
+- **`error_handling` load test** for the 61 records new in 2.74, re-run through cloud-triggered runs in both editions (2026-11-27 and 2026-11-28): 26 runs, all as expected, including the controls. The load test for the older records was last run on PAD 2.73 and was not repeated.
+- The Deployment KB header now names both 2.74 builds. The 17-probe parity test and the Designer-side details were not re-run.
+
 ## 3.9.3 (2026-11-27)
 
 Re-validated on the second PAD 2.74 build (2.74.00215.26322). Classic KB 3.5.1 and Power Fx edition 1.2.1: the records are the same as in 3.5.0 and 1.2.0, with the new build and re-paste date. The Type References (3.1.1 and Power Fx 1.0.0) carry the new date only, and the prompts and guides are unchanged.
@@ -7,7 +20,7 @@ Re-validated on the second PAD 2.74 build (2.74.00215.26322). Classic KB 3.5.1 a
 - **This PAD build changed nothing for Robin.** The action ids, arguments, outputs and declared errors of all 1,271 selector forms were re-extracted from the module DLLs and are identical to 2.74.00191.26302.
 - **Full re-paste, both editions:** all 1,135 golden examples re-pasted exactly as published, 93 batches each, zero errors.
 - **Syntax regression:** all 456 probes in `rules/probe-corpus.json` re-pasted. Every probe gave the same outcome and row count as on 2.74.00191.26302. The corpus and `rules/robin-rules.json` now name the new build.
-- **Not re-run on this build:** the `error_handling` load test (cloud-triggered runs) and the Deployment KB's checks, both last run on 2.74.00191.26302.
+- **Not re-run on this build:** the `error_handling` load test (cloud-triggered runs) and the Deployment KB's checks, both last run on 2.74.00191.26302. (Both were re-run in 3.9.4.)
 
 ## 3.9.2 (2026-11-07)
 
